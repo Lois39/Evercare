@@ -58,4 +58,5 @@ gulpfile.tmp.*
 /html-demo
 /html-starter-demo
 
-config.bat
+
+.env*
